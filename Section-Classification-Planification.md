@@ -32,7 +32,7 @@ The development tasks and roadmap of the Scientific Article Section Classificati
 
 ### Paper
 
-- [x] [Pa-1.]() Create an overleaf document with a generic template (LNCS, ACL, etc.) 
+- [x] [Pa-1.]() Create an overleaf document with a generic template (LNCS, ACL, etc.) [[SOLVED](https://github.com/jmschnei/ScientificArticleSectionClassification/issues/1)]
 - [ ] [Pa-2.]() Include related work.
 - [ ] [Pa-3.]() 
 - [ ] [Pa-4.]() 
