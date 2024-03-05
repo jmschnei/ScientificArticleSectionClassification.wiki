@@ -2,11 +2,8 @@ The development tasks and roadmap of the Scientific Article Section Classificati
 
 ### Offline Processing
 
-- [ ] [Off-1.]() Label Generation using titles. The automatic generation of labesl throught he usage of existing datasets of scientific papers, where titles and texts of sections are already provided. The titles are extracted, ranked and filtered basedd on frequency. The mosot frequent ones are used as labels. 
-  - Literature analysis about the topic to see where we are
-  - 
-  - 
-- [ ] [Off-2.]() Manual Label Generation. Define manually a set of labels that correspoond to sections. 
+- [ ] [Off-1.]() Label Generation using titles. The automatic generation of labels through the usage of existing datasets of scientific papers, where titles and texts of sections are already provided. The titles are extracted, ranked and filtered based on frequency. The most frequent ones are used as labels. 
+- [ ] [Off-2.]() Manual Label Generation. Define manually a set of labels that correspond to sections. 
 
 ### Dataset Annotation
 
@@ -16,9 +13,9 @@ The development tasks and roadmap of the Scientific Article Section Classificati
 
 ### Model Training
 
-- [ ] [MT-1.]() Model selection. 
-- [ ] [MT-2.]() Data Preparation. 
-- [ ] [MT-3.]() Training.
+- [ ] [MoT-1.]() Model selection. 
+- [ ] [MoT-2.]() Data Preparation. 
+- [ ] [MoT-3.]() Training.
 
 ### Experiments
 
@@ -35,7 +32,7 @@ The development tasks and roadmap of the Scientific Article Section Classificati
 
 ### Paper
 
-- [ ] [Pa-1.]() Create an overleaf document with a generic template (LNCS, ACL, etc.) 
+- [x] [Pa-1.]() Create an overleaf document with a generic template (LNCS, ACL, etc.) 
 - [ ] [Pa-2.]() Include related work.
 - [ ] [Pa-3.]() 
 - [ ] [Pa-4.]() 
